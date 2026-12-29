@@ -16,7 +16,7 @@ I don't believe much in fancy titles. I'm the kind of person who tackles an infr
 - **Infrastructure & Automation** — virtualization with Proxmox and Hyper-V, Windows Server and Linux, Ansible, monitoring with Zabbix, remote support with MeshCentral, corporate systems and ERP integration.
 - **Backend & Databases** — Go, C#/.NET, PHP and Python; MariaDB and MySQL; REST/OpenAPI APIs, WebSocket and network protocols.
 - **AI Systems** — LLM application engineering: hybrid retrieval (vector embeddings + keyword search), memory consolidation and layered context assembly, prompt engineering, and local-first AI applications with client-side encryption.
-- **Automation & Tooling** — Python automation and bots, API development and integration, and content and manifest tooling, including Steam depots and large-scale content libraries.
+- **Automation & Tooling** — Python automation and bots, API development and integration, and content and manifest tooling for large-scale digital content libraries.
 - **Legacy Systems** — Flash and ActionScript 3, the SWF format and its editing and inspection tools, WebAssembly and .NET Framework.
 - **Android** — Kotlin and Android SDK/Gradle, root and Magisk, kernels, device recovery and modification.
 - **Translation & Localization** — manga and visual novel translation into PT-BR, Japanese, glossaries and translation workflow automation.
